@@ -1,6 +1,6 @@
-There is a list of currently supported actors. Click on interesting actor to get info about it's usage.
+There is a list of currently supported widgets. Click on interesting widget to get info about it's usage.
 
-* Actor
+* [Actor Widget] (https://github.com/1nt3g3r/gdx-xml-ui/wiki/Actor Widget)
 * Group
 * Image
 * Label
