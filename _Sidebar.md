@@ -1,4 +1,5 @@
 * [Introduction] (https://github.com/1nt3g3r/gdx-xml-ui/blob/master/README.md)
+* [Naming Conventions] (https://github.com/1nt3g3r/gdx-xml-ui/wiki/Naming-Conventions)
 * Supported widgets
     - [Actor] (https://github.com/1nt3g3r/gdx-xml-ui/wiki/Actor-Widget)
     - [Group] (https://github.com/1nt3g3r/gdx-xml-ui/wiki/Group-Widget)
